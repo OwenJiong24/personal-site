@@ -142,7 +142,7 @@ Screenshots are filed the same day. Conclusions only from screenshots, never fro
 |---|---|---|---|---|---|---|
 | 2026-11-03 | — (fetch layer measured, see above) | — | — | — | not submitted | test design published |
 | **2026-11-12** (P1, promised for 11-10) | Google, Bing, DuckDuckGo | — | — | — | **not measurable**: every engine blocked or degraded the query | fetch layer passes (200, 28,113 bytes EN / 23,490 ZH, `Product`+`Offer`+`FAQPage`+price all in the no-JS HTML; the page is one of 112 URLs in `sitemap-0.xml`). Index state could not be read anonymously - see the note below |
-| 2026-11-27 | to run | | | | | window pass 1 |
+| **2026-11-27** (festival window 1; executed 2026-11-30) | Anonymous Google + Bing HTML; the five login engines (ChatGPT w/ search, Perplexity, Gemini, Copilot, Google AI Overviews) were **not run** | — | — | — | **unmeasurable**: no authenticated session | cited 0 / used 0 / **absent 20** across the 10 fixed prompts x 2 anonymous engines; `absent` means our domain was not visible to a plain fetcher, not that the page is unindexed - the same method cannot find our own page in a site: query. Login-engine states are recorded as unmeasured, not scored absent. Screenshots: `tools/audit/aieo-window1-20261127/` |
 | 2026-12-02 | to run | | | | | shared check date with the 11-02 essay |
 | 2027-01-15 | to run | | | | | P2 / P4 verdict |
 
@@ -177,3 +177,7 @@ Related: [the earlier test of "AI crawlers are reading us" (0 citations, check d
 **What this changes about the prediction.** P1 was written as "the product page will be indexed by at least one engine within seven days". It is now scored **undecided, not failed**: the measurement method I chose cannot see the thing it was meant to measure. The honest correction is to name the instrument that can - Google Search Console and Bing Webmaster Tools - and to state that neither has been connected, so there is also **no evidence the sitemap was ever submitted**. Anything I wrote before this date that implied submission is withdrawn here.
 
 **Stance, check date 2026-12-12.** If nothing is submitted, the cited count stays at zero for reasons that have nothing to do with content quality. Prediction: on 2026-12-12, with no console connection, at least one engine will still refuse to show us a `site:` result set that includes this page - i.e. the index stays **unmeasurable**, not merely empty. Test: repeat the three engine probes with and without a logged-in Search Console session, and record which of them change state.
+
+### Festival window 1, 2026-11-27 (executed 2026-11-30)
+
+Twenty anonymous checks returned no sighting of our domain: cited 0 / used 0 / absent 20. The five engines this test was designed around all require an authenticated session, which was not available, so they are recorded as **unmeasured** rather than as zero. That distinction matters: an unrun engine cannot produce a citation count, and a `site:` query through the same fetcher cannot find our own page either. The result is a baseline for the date, not a verdict on visibility. Screenshots are filed in the workspace under `tools/audit/aieo-window1-20261127/`.
