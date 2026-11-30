@@ -61,3 +61,7 @@ faq:
 ## One check that keeps you honest
 
 After shooting, ask three questions: **what is it, how big, why is it worth the price.** If three images answer them, it is ready to list.
+
+## P1 — a stance added 2026-11-30
+
+**P1 (check date 2026-12-30):** we photograph one product in three ways (window light, lamp, direct sun) and publish the three files with the date and a note on which we would actually list. No claim about which converts without measured orders. Method links: [packaging and breakage cost](/guides/packaging-cost-and-breakage/) and [the pricing calculator](/tools/pricing-calculator/).

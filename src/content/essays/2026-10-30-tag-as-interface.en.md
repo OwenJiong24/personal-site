@@ -38,3 +38,7 @@ Corollary: **the foundation of any content platform is not the editor, it is tha
 My first version had HTML and RSS, which looked "human-readable" enough. A model reading it got no author entity, no update time, no language or translation relation — so it could only treat me as unattributed text. Only after the structured layer existed was "the same person, writing continuously" decidable.
 
 So the order is: **fact model → structured declarations → machine index → distribution**. Do it in reverse and you redo all of it.
+
+## P1 — a stance added 2026-11-30
+
+**P1 (check date 2026-12-30):** we will re-read this page with a plain fetcher on that date and publish the byte count and the number of machine-readable links. If AI agents can use this page, at least one current engine should surface it for a named prompt; we will publish the result either way. Method: the same fixed-question panel used on [the citation baseline](/lab/citation-panel-baseline/) and [the AIEO product test](/essays/2026-11-03-aieo-product-test/).

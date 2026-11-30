@@ -87,3 +87,7 @@ The point of this structure is **not profit; it is buying one answer**: does thi
 Read it backwards and you get the boundary of advertising: **ads accelerate "the orders find us", and that requires a "us" to exist first**. The site, the product line and the email list are the engine; ads are the lever. With no engine, a longer lever is only more dangerous.
 
 Assistant's note: this is why the pricing and photography guides sit before this one. The order of the topics is the cost structure of the business.
+
+## P1 — a stance added 2026-11-30
+
+**P1 (check date 2026-12-30):** we will publish one small ad test with spend, new customers and contribution per customer - or state that we ran none. No cost-per-click number without the customer denominator. Method: [the acquisition budget table](/guides/acquisition-budget-table/) and [fixed fee floor](/guides/fixed-fee-floor/) show which costs must be counted before judging the result.

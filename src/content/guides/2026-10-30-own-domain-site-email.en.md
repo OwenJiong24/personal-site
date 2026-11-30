@@ -83,3 +83,7 @@ That line is about the power of a platform; it works in reverse too: **your site
 > — from my own notes (redacted)
 
 Handmade never sold efficiency. It sold who made it, why, and why others cannot. Your own site is where that endowment gets **fixed in place**: works sell out, pages do not.
+
+## P1 — a stance added 2026-11-30
+
+**P1 (check date 2026-12-30):** we publish the measured cost of our own domain, hosting and email for the prior twelve months, divided by new customers. The number is either a real cost per customer or zero because we never bought a customer; we will not publish an industry estimate. Compare with [the acquisition budget table](/guides/acquisition-budget-table/) and [the fee guide](/guides/2026-11-04-selling-fee-comparison/).

@@ -80,3 +80,7 @@ In one line: **AI can write your manual. It cannot write your signature.**
 4. Publish. Note what you changed, and give it better input next time.
 
 Done this way, AI is an amplifier. Done the other way, it is a substitute — and substitutes carry no premium.
+
+## P1 — a stance added 2026-11-30
+
+**P1 (check date 2026-12-30):** we will publish one real task where an AI agent completed a maker workflow, with the prompt, the output and the part a human had to redo. The number to publish is the redo share. Method: compare against [the handmade seller playbook](/essays/handmade-seller-agent-playbook/) and [the citation baseline](/lab/citation-panel-baseline/).

@@ -59,3 +59,7 @@ Two to four sends a month, three kinds of content only: previews, process detail
 ## A checkable goal
 
 Within three months: 100 subscribers, welcome-email open rate above 50%, and the first repeat purchase coming from someone on the list. Hit those three and you have a second leg that does not depend on the platform.
+
+## P1 — a stance added 2026-11-30
+
+**P1 (check date 2026-12-30):** we publish the size of an owned channel we actually control — the email list — with the signup source and the date, even if the number is zero. We will not report a follower count as owned. Method: compare with [repeat purchase math](/guides/repeat-purchase-math/) and [the acquisition budget table](/guides/acquisition-budget-table/).
