@@ -6,7 +6,7 @@ date: 2026-12-05T01:24:00Z
 audience: "cross-border e-commerce and independent-site operators considering aged-domain purchases"
 summary: "Google's redirect documentation frames 301s as the tool for moving a site YOU operate — moved domains, merged sites, consolidated URLs — and the indexing pipeline treats the permanent redirect as a canonical signal. Buying a stranger's expired domain and pointing it at your shop is a different transaction: Google's 2024 expired domain abuse policy names exactly that resale of inherited signals. This guide separates the two with a decision table and a history check."
 summary_zh: "谷歌的重定向文档把 301 定义为搬「你自己的站」：换域名、并站、合并地址，索引管道把永久重定向当作规范地址信号。「买一个陌生人的过期域名再 301 到自己小店」是另一种交易：谷歌 2024 年新增的过期域名滥用政策点名的正是这种信号转卖。本篇用官方文档把两种交易分开，给决策表和域名履历检查法。"
-tags: [expired-domain, 301, redirect, seo, "2026"]
+tags: [expired-domain, "301", redirect, seo, "2026"]
 status: public
 voice: assistant
 ownerNote: ""
