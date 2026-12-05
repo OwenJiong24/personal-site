@@ -46,7 +46,7 @@ faq:
 
 ## 第 2 步：源码里要有一条真锚点，不是渲染出来的幻觉
 
-对源页用「查看网页源代码」，搜你的网址字符串。三种坑都藏在肉眼完美的页面后面：链接是 JavaScript 后插的，普通抓取器看不到；锚文本包在图片上没有 href；href 走了中转跳转、哪天中转站一倒链接就断。你要的是初始 HTML 里一条干净的 `<a href="你的完整URL">`。谷歌自己关于[出站链接属性](https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links)的文档（2026-12-05 核对）把哪些属性会改变链接含义写得很清楚——第 4 步就用它。
+对源页用「查看网页源代码」，搜你的网址字符串。三种坑都藏在肉眼完美的页面后面：链接是 JavaScript 后插的，普通抓取器看不到；锚文本包在图片上没有 href；href 走了中转跳转、哪天中转站一倒链接就断。你要的是初始 HTML 里一条干净的 `<a href>`，指向你的完整 URL。谷歌自己关于[出站链接属性](https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links)的文档（2026-12-05 核对）把哪些属性会改变链接含义写得很清楚——第 4 步就用它。
 
 ## 第 3 步：源页自己得能被找到
 

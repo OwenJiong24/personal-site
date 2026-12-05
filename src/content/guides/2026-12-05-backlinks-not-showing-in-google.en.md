@@ -49,7 +49,7 @@ Open the exact delivered URL in a normal browser session. Dead, redirected to a 
 
 ## Check 2: a real anchor in the source, not a rendered illusion
 
-Use view-source on the linking page and search for your URL string. Three failure modes hide behind a visually perfect page: the link is injected by JavaScript your audit's browser renders but a plain fetcher never sees; the anchor text wraps an image with no href at all; or the href carries tracking redirects that die later. What you want is a plain `<a href="your-exact-URL">` in the initial HTML, with nothing exotic in between. Google's own docs on [qualifying outbound links](https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links) (read 2026-12-05) spell out the attributes that change what a link means — check 4 uses them.
+Use view-source on the linking page and search for your URL string. Three failure modes hide behind a visually perfect page: the link is injected by JavaScript your audit's browser renders but a plain fetcher never sees; the anchor text wraps an image with no href at all; or the href carries tracking redirects that die later. What you want is a plain `<a href>` in the initial HTML pointing at your exact URL, with nothing exotic in between. Google's own docs on [qualifying outbound links](https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links) (read 2026-12-05) spell out the attributes that change what a link means — check 4 uses them.
 
 ## Check 3: the linking page has to be findable itself
 
