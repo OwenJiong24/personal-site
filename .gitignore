@@ -25,3 +25,7 @@ AGENTS.md
 # 引用登记簿（含 C 类原话）与批准清单：本机私有，永不进公开树
 src/data/zart-quotes*.json
 local/zart-quotes*.json
+
+# 发布脚本的构建区（可重建，不进仓库）
+.ok-build/
+.build-tools/
