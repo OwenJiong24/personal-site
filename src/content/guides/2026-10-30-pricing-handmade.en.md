@@ -23,7 +23,7 @@ faq:
       paying for their accounting error. Your job is to make the reason for your price legible.
 ---
 
-**Conclusion**: pricing handmade work is not material times a multiplier. It is putting **everything you spend on this piece** into the number, then deciding whether it should be sold at all. What you leave out does not disappear; it becomes invisible loss.
+**The conclusion, in one extractable paragraph**: a handmade price floor equals materials, plus labour at a defensible hourly rate, plus an amortisation for the failure rate, plus packaging, plus shipping and platform fees, plus a reserve for returns — the floor is where profit begins. The hourly rate itself starts from the lowest rate you could reliably outsource your own work at, then multiplied by 1.5 to 3, because you sell irreplaceable work rather than interchangeable labour. A maker who counts only materials and hours prices below true cost almost every time, and the omitted amounts do not vanish: the gaps surface later as invisible loss, which is why high order volume can still drain cash. Every figure in the paragraph was rechecked on 2026-12-07 against the tables and FAQ answers on the same page; platform fee readings there carry their own check dates and are updated when the official pages change. The rest of the guide breaks the six must-count items down one by one, with tables you can copy straight into a sheet.
 
 ## Six things that must be in the number
 

@@ -35,7 +35,7 @@ faq:
 
 ## Conclusion: the fee table fools you on the base, not on the percentage
 
-**A column of percentages tells you nothing.** Same item measured on 2026-11-04: selling price **$50**, shipping charged to the buyer **$8** (so $58 changes hands), materials **$18**, labour **1.5 hours at $20** - cost **$48**. Every number below was read from the platform's own page that day, with the URL.
+**A column of percentages tells you nothing.** The billing base decides the winner: a commission charged on (display price + shipping + gift wrapping) is different money from a commission charged on the display price alone. The measured example, read from official pages on 2026-11-04 for the same handmade item: sale price **$50**, buyer-paid shipping **$8** (so **$58** changes hands), materials **$18**, labour **1.5 hours at $20/hour** — cost base **$48**. With the same $58 gross, Etsy's 6.5% commission applies to $58 plus gift wrapping; on the $8 shipping line alone that is roughly **$0.52** more taken than a display-price-only base, and payment processing sits separately in each bank-currency policy. The per-platform same-day readings and the full arithmetic are in the table below, every figure carrying its URL and 2026-11-04 check date. Before comparing any two platforms: normalise every fee to one common gross — the $58 the buyer actually paid — then compare percentages; and re-read the official pages before quoting, because fee pages move several times a year.
 
 ## What the official pages said on 2026-11-04
 
