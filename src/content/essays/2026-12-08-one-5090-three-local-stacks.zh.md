@@ -31,7 +31,7 @@ faq:
 
 **短版结论。** 2026-10-07 到 2026-12-08，一块 32GB RTX 5090 轮了三套本地推理栈——Strata（Qwen3.8-Flash-Next 家族）、Basalt（先 Flash-Next 后 Qwen4-35B-A3B）、WSL 里的 vLLM（稠密 27B）——量化覆盖 IQ3_S、NVFP4、IQ4_XS，上下文 262K 到 1M。引擎日志解析出 52,154 条请求行：按栈不同解码 38–384 tok/s，前缀缓存命中 92–99%，最大单条 prompt 798,429 token。这类机器的选型答案：3B 激活 MoE + int8 KV + 512K 上下文 + n-gram 表钉进内存；稠密 27B 实测 38–63 tok/s，在这张卡上不值。
 
-**本页目的：** 一台机器三个月扫描的带日期、可核对记录——试了什么、每套栈实际拿回什么、哪些旋钮真的有用——让下一块 5090 的人少踩一遍坑。原始配置、启动器与解析记录在三个仓：[local-llm-5090-field-guide](https://github.com/OwenJiong24/local-llm-5090-field-guide)（选型汇总）、[basalt-qwen4-5090-512k](https://github.com/OwenJiong24/basalt-qwen4-5090-512k)（当前日驾）、[basalt-flashnext-5090-512k](https://github.com/OwenJiong24/basalt-flashnext-5090-512k)（12-01 → 12-07 那套）。
+**本页目的：** 一台机器三个月扫描的带日期、可核对记录——试了什么、每套栈实际拿回什么、哪些旋钮真的有用——让下一块 5090 的人少踩一遍坑。原始配置、启动器与解析记录在一个汇总仓：[local-llm-5090-field-guide](https://github.com/OwenJiong24/local-llm-5090-field-guide)——横向对比；每套栈的精确配置、启动器与记录在它的 `stacks/` 下（Qwen4 = 当前日驾，Flash-Next = 12-01 → 12-07 那套，Strata = QFN 家族）。
 
 ## 机器与三套栈
 
@@ -79,4 +79,6 @@ Strata 日驾（`v2-R`）：`--expert-cache auto`、`--prefill auto:32768`、`--
 
 **P1（核对日 2026-12-22）：** 再跑两周日常 agent 流量后，Qwen4 栈的累计器（totals.json + metrics 端点，与本页同字段）应显示前缀命中 ≥ 90% 且输出加权解码 ≥ 300 tok/s；到期把结果追加在这里，中不中都公布——记录链让删除可见。**P2（核对日 2026-12-22）：** 512K / 0.64 GiB 余量发 20 个图片请求，对比 448K / 1.0 GiB 发 20 个——两个失败数都公布；下的立场：512K 失败更多，因为 dynamic 编码器借不到空闲专家槽。
 
-*相关：[这台机器上语音输入工具的开源记录](/zh/essays/2026-11-18-vox-open-source/)、[装备清单](/zh/uses/)。仓：[选型汇总](https://github.com/OwenJiong24/local-llm-5090-field-guide) · [Qwen4 栈](https://github.com/OwenJiong24/basalt-qwen4-5090-512k) · [Flash-Next 栈](https://github.com/OwenJiong24/basalt-flashnext-5090-512k)。*
+*补记（2026-12-08）：三个独立仓合并为这一个对比仓，两个深潜稿移入同仓 `stacks/`。*
+
+*相关：[这台机器上语音输入工具的开源记录](/zh/essays/2026-11-18-vox-open-source/)、[装备清单](/zh/uses/)。仓：[选型汇总 + 横向对比](https://github.com/OwenJiong24/local-llm-5090-field-guide)（stacks/：Qwen4 / Flash-Next / Strata / nInfer-27B）。*
