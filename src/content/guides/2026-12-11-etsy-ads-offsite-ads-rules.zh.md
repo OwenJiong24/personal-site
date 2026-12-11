@@ -105,11 +105,11 @@ faq:
 | $0.50 | $25 | 15% | 13.3% |
 | $0.50 | $60 | 12% | 6.9% |
 
-读法：CPC $0.20、客单 $25 时，活动的转化率要高于约 5.3%，每单广告成本才比同一笔销售被收 15% 站外费便宜。每行都是示例输入上的代数；**对真实店铺的效果在实测前未验证**——我们会跑的设计是[小预算测试](/zh/guides/2026-10-30-small-budget-ads/)，预算出自[获客预算表](/zh/guides/2026-11-22-acquisition-budget-table/)。
+读法：CPC $0.20、客单 $25 时，活动的转化率要高于约 5.3%，每单广告成本才比同一笔销售被收 15% 站外费便宜。每行都是示例输入上的代数；**对真实店铺的效果在实测前未验证**——我们会跑的设计是[小预算测试](/zh/guides/2026-10-30-small-budget-ads/)，预算出自[获客预算表](/zh/guides/acquisition-budget-table/)。
 
 ## 站外强制之后，计划里变的是什么
 
-滚动 365 天超过 $10,000 之后费率降到 12%，但退出按钮没了——文章的退出路径以从未越线为前提，参与是「for the lifetime of your shop」。费从广告费之前的销售额里扣，所以一笔归因订单要背：费率% + 市场费 + 固定费——用[费率对比](/zh/guides/2026-11-04-selling-fee-comparison/)和[固定费地板](/zh/guides/2026-11-19-fixed-fee-floor/)重算一遍，再决定要不要按这个方式定价。
+滚动 365 天超过 $10,000 之后费率降到 12%，但退出按钮没了——文章的退出路径以从未越线为前提，参与是「for the lifetime of your shop」。费从广告费之前的销售额里扣，所以一笔归因订单要背：费率% + 市场费 + 固定费——用[费率对比](/zh/guides/2026-11-04-selling-fee-comparison/)和[固定费地板](/zh/guides/fixed-fee-floor/)重算一遍，再决定要不要按这个方式定价。
 
 ## 信这两个数字之前的自查
 
@@ -125,4 +125,4 @@ faq:
 - **P2**：到 **2027-02-11**，用那天的官方费率数字与费率对比日志重算盈亏平衡表，公布差值。
 - **现在未验证**：任何真实店铺的盈亏平衡 CVR；官方「更高预算能帮广告学会什么有效」的说法；站外归因会不会偏向我们选的 listing（文章说「You can't choose which listings are advertised」）。**只有引用的官方原文、它的 URL 与读取日期被断言。**
 
-相关：[小预算广告](/zh/guides/2026-10-30-small-budget-ads/)、[获客预算表](/zh/guides/2026-11-22-acquisition-budget-table/)、[费率对比](/zh/guides/2026-11-04-selling-fee-comparison/)、[固定费地板](/zh/guides/2026-11-19-fixed-fee-floor/)、[Etsy 标签与属性](/zh/guides/2026-12-10-etsy-tags-attributes-search/)、[渠道对比表](/zh/essays/2026-11-03-handmade-selling-channels-2027/)。
+相关：[小预算广告](/zh/guides/2026-10-30-small-budget-ads/)、[获客预算表](/zh/guides/acquisition-budget-table/)、[费率对比](/zh/guides/2026-11-04-selling-fee-comparison/)、[固定费地板](/zh/guides/fixed-fee-floor/)、[Etsy 标签与属性](/zh/guides/2026-12-10-etsy-tags-attributes-search/)、[渠道对比表](/zh/essays/2026-11-03-handmade-selling-channels-2027/)。

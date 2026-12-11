@@ -111,11 +111,11 @@ The two products charge on different events: Etsy Ads charges per click whether 
 | $0.50 | $25 | 15% | 13.3% |
 | $0.50 | $60 | 12% | 6.9% |
 
-Read it this way: at a $0.20 CPC and a $25 order, the campaign must convert above roughly 5.3% for each ad order to cost less than the 15% Offsite fee would have charged on the same sale. Every row is algebra on example inputs; **the effect on a real shop is unverified until measured** - [the small-budget test](/guides/2026-10-30-small-budget-ads/) is the design we would run, and [the acquisition budget table](/guides/2026-11-22-acquisition-budget-table/) is where the budget comes from.
+Read it this way: at a $0.20 CPC and a $25 order, the campaign must convert above roughly 5.3% for each ad order to cost less than the 15% Offsite fee would have charged on the same sale. Every row is algebra on example inputs; **the effect on a real shop is unverified until measured** - [the small-budget test](/guides/2026-10-30-small-budget-ads/) is the design we would run, and [the acquisition budget table](/guides/acquisition-budget-table/) is where the budget comes from.
 
 ## When Offsite is mandatory, and what changes in the plan
 
-Above $10,000 rolling 365 days the fee drops to 12% but the opt-out button is gone - the article's opt-out path is conditioned on never crossing the line, and participation runs "for the lifetime of your shop". The fee comes off the sale amount before the advertising fee, so an attributed order carries fee% plus your marketplace fees plus fixed fees: recompute with [the fee comparison](/guides/2026-11-04-selling-fee-comparison/) and [the fixed-fee floor](/guides/2026-11-19-fixed-fee-floor/) before pricing an order that way.
+Above $10,000 rolling 365 days the fee drops to 12% but the opt-out button is gone - the article's opt-out path is conditioned on never crossing the line, and participation runs "for the lifetime of your shop". The fee comes off the sale amount before the advertising fee, so an attributed order carries fee% plus your marketplace fees plus fixed fees: recompute with [the fee comparison](/guides/2026-11-04-selling-fee-comparison/) and [the fixed-fee floor](/guides/fixed-fee-floor/) before pricing an order that way.
 
 ## The check before you trust either number
 
@@ -131,4 +131,4 @@ Above $10,000 rolling 365 days the fee drops to 12% but the opt-out button is go
 - **P2**: by **2027-02-11** we recompute the break-even table with that day's official fee numbers and the fee-comparison log, and publish the delta.
 - **Unverified now**: the break-even CVR for any real shop; the official claim that a higher budget "can help your ads learn what works"; whether Offsite attribution could ever favour a listing of our choosing (the article says "You can't choose which listings are advertised"). Only the quoted official text, its URLs and the read date are asserted.
 
-Related: [small-budget ads](/guides/2026-10-30-small-budget-ads/), [acquisition budget table](/guides/2026-11-22-acquisition-budget-table/), [selling fee comparison](/guides/2026-11-04-selling-fee-comparison/), [fixed-fee floor](/guides/2026-11-19-fixed-fee-floor/), [Etsy tags and attributes](/guides/2026-12-10-etsy-tags-attributes-search/), [the channel table](/essays/2026-11-03-handmade-selling-channels-2027/).
+Related: [small-budget ads](/guides/2026-10-30-small-budget-ads/), [acquisition budget table](/guides/acquisition-budget-table/), [selling fee comparison](/guides/2026-11-04-selling-fee-comparison/), [fixed-fee floor](/guides/fixed-fee-floor/), [Etsy tags and attributes](/guides/2026-12-10-etsy-tags-attributes-search/), [the channel table](/essays/2026-11-03-handmade-selling-channels-2027/).
