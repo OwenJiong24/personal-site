@@ -2,7 +2,7 @@
 lang: en
 key: 2026-12-15-etsy-listing-photos-rules
 title: "Etsy listing photos: the platform's own rules (read 2026-12-15) - 2000px, the 635px first-photo floor tied to search, one unedited photo, and the watermark penalty"
-date: 2026-12-15T22:00:00Z
+date: 2026-12-15T21:00:00Z
 audience: "Etsy sellers deciding photo sizes, whether the first image must be the unedited one, whether to watermark, and how much AI editing the platform allows"
 summary: "Etsy's four help articles on listing photos, read with a plain fetcher on 2026-12-15, state the citable rules: five file types only (.jpg/.gif/.png/.svg/.heic - animated gifs and transparent pngs unsupported, transparency renders black); listing photos at least 2000px wide and height recommended; the first photo at least 635px 'to avoid showing up lower in searches'; files over 1MB may not finish uploading; at least one unedited photo per listing (real item, real background - crop, resize, watermark and format changes allowed); AI editing allowed on the other photos as long as edits do not make the item appear different, with disclosure required for AI-made items; watermarks make photos unsuitable for Etsy's own features and ineligible for off-site ad programs like Google Shopping; alt text up to 250 characters, readable by search engines outside Etsy."
 summary_en: "Etsy listing photo rules quoted from four help articles read 2026-12-15 - sizes, the 635px first-photo search floor, the one-unedited-photo rule, the AI boundary, and the watermark penalty."

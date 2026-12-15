@@ -2,7 +2,7 @@
 lang: zh
 key: 2026-12-15-etsy-listing-photos-rules
 title: "Etsy listing 照片：平台自己页面写的规则（2026-12-15 读取）——2000px、与搜索挂钩的 635px 首图底线、一张未编辑照，以及水印的代价"
-date: 2026-12-15T22:00:00Z
+date: 2026-12-15T21:00:00Z
 audience: "在决定照片尺寸、首图是否必须用未编辑照、要不要加水印、以及 AI 编辑边界能放多宽的 Etsy 卖家"
 summary: "Etsy 帮助分区「Listing Photos」下四篇文章，2026-12-15 用普通抓取器读到，可引用的规则是：只支持五种文件类型（.jpg/.gif/.png/.svg/.heic——动图 gif 与透明 png 不支持，透明部分渲染成黑色）；listing 照片建议宽高至少 2000px；首图至少 635px，页面原文把它与搜索位置挂钩（「to avoid showing up lower in searches」）；超过 1MB 可能传不完；每条 listing 至少一张未编辑照（真实商品、真实背景——裁剪、缩放、水印、改格式允许）；其余照片可以用 AI 编辑，只要不让商品看起来不一样，AI 制成品必须披露；水印会让照片失去 Etsy 自家功能（如 Etsy Finds 邮件）与站外广告项目（如 Google Shopping）的资格；替代文本至多 250 字符，站外搜索引擎读得到。"
 summary_en: "Etsy listing photo rules quoted from four help articles read 2026-12-15 - sizes, the 635px first-photo search floor, the one-unedited-photo rule, the AI boundary, and the watermark penalty."
