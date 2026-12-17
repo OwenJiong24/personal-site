@@ -515,7 +515,7 @@ export async function pageDoc(name: PageName, root: URL): Promise<string> {
         '',
         `- EN page: ${abs(root, '/tools/sef-reader/')}`,
         `- ZH page: ${abs(root, '/zh/tools/sef-reader/')}`,
-        `- Reader file: ${abs(root, '/sef-reader.html')} — snapshot sha256 1469463317b9733c928fc9f85e9b5c5829137b58fd4d6585a779101a83577ca0 (6,490,726 bytes, upstream plus one noindex meta line); upstream reader.html sha256 3f7d1d69691d6c89abcf4c6478c22a893fb7e85e4ace39b4c17f70e6c2788200 (6,490,688 bytes)`,
+        `- Reader file: ${abs(root, '/sef-reader')} — snapshot sha256 1469463317b9733c928fc9f85e9b5c5829137b58fd4d6585a779101a83577ca0 (6,490,726 bytes, upstream plus one noindex meta line); upstream reader.html sha256 3f7d1d69691d6c89abcf4c6478c22a893fb7e85e4ace39b4c17f70e6c2788200 (6,490,688 bytes)`,
         '- Source of truth: https://github.com/OwenJiong24/sef-founders (reader.html, built by build.py)',
         '- Status: publication candidate; the 75-chapter independent review and rights clearance remain open gates.',
       ].join('\n') + '\n';

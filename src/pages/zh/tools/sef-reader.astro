@@ -6,7 +6,8 @@ import { site } from '../../../lib/site';
 // 快照字节级等于 SEF 公开仓 reader.html（v0.66 QA4D3 构建）；哈希印在页上供核对。
 // 不用 iframe：站点基线 X-Frame-Options DENY + frame-ancestors 'none'，顶层链接打开阅读稿。
 
-const reader = '/sef-reader.html';
+// 清洁 URL：Pages 对 .html 做 308→clean 归一（全站内部链接惯例）；dist 里仍是 sef-reader.html。
+const reader = '/sef-reader';
 const sha = '1469463317b9733c928fc9f85e9b5c5829137b58fd4d6585a779101a83577ca0';
 const bytes = '6,490,726';
 const upstreamSha = '3f7d1d69691d6c89abcf4c6478c22a893fb7e85e4ace39b4c17f70e6c2788200';
