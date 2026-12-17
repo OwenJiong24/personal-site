@@ -1,0 +1,137 @@
+---
+import Base from '../../layouts/base.astro';
+import { site } from '../../lib/site';
+
+// 数据型工具（不套计算器镜像管线）：SEF 双语全书阅读稿离线快照，2026-12-17 加。
+// 快照字节级等于 SEF 公开仓 reader.html（v0.66 QA4D3 构建）；哈希印在页上供核对。
+// 不用 iframe：站点基线 X-Frame-Options DENY + frame-ancestors 'none'，顶层链接打开阅读稿。
+
+const reader = '/sef-reader.html';
+const sha = '1469463317b9733c928fc9f85e9b5c5829137b58fd4d6585a779101a83577ca0';
+const bytes = '6,490,726';
+const upstreamSha = '3f7d1d69691d6c89abcf4c6478c22a893fb7e85e4ace39b4c17f70e6c2788200';
+const upstreamBytes = '6,490,688';
+const self = '/tools/sef-reader';
+const root = Astro.site ?? new URL('https://orangeknows.com');
+const U = (x: string) => new URL(x, root).toString();
+
+const faq = [
+  {
+    q: 'What is this reader?',
+    a: 'One self-contained HTML file holding all 75 bilingual chapters, the six appendices and the quiz answers of the SEF textbook (v0.66 publication candidate). Open it and it reads offline; the source links inside chapters need internet.',
+  },
+  {
+    q: 'Where does the file come from?',
+    a: `A snapshot of reader.html from the public repo github.com/OwenJiong24/sef-founders, built by that repo's build.py (v0.66 QA4D3 edition): the upstream bytes plus one noindex meta line, the only difference. The snapshot hash (${sha}, ${bytes} bytes) and the upstream hash (${upstreamSha}, ${upstreamBytes} bytes, what the repo's CURRENT_EDITION.json records) are both printed below.`,
+  },
+  {
+    q: 'Does it collect anything?',
+    a: "No. The file runs entirely in your browser: no account, no network calls; the only storage is the reader's own local reading-progress and language-mode memory (localStorage). The hosting headers follow the site baseline.",
+  },
+  {
+    q: 'Is the book finished?',
+    a: 'No. It is the publication candidate: the 75-chapter independent review, rights clearance and final visual acceptance are open gates in the repo (qa/EXT01_GATE_MATRIX.md). The reader shows candidate text, not a final edition.',
+  },
+  {
+    q: 'Can I read it on a phone?',
+    a: 'Yes. The reader has three language modes (zh / en / both) and zoomable figures; its QA trail includes offline two-viewport checks. Mobile visual acceptance remains an open gate in the repo.',
+  },
+  {
+    q: 'What license applies to the reader file?',
+    a: 'Content license CC-BY-4.0 (chapters, figures, answers); the build script that regenerates it is MIT. The mapping table is in the repo LICENSE.',
+  },
+];
+
+const appLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebApplication',
+  name: 'SEF bilingual book reader (offline snapshot)',
+  url: U(self),
+  applicationCategory: 'EducationalApplication',
+  operatingSystem: 'Any (browser)',
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  browserRequirements: 'Static self-contained HTML; works offline once loaded. The reader keeps its own reading progress in local browser storage.',
+  inLanguage: 'en',
+  creator: { '@type': 'Person', name: site.author, url: U('/') },
+};
+const faqLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+};
+const crumbLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: U('/') },
+    { '@type': 'ListItem', position: 2, name: 'Tools', item: U('/tools') },
+    { '@type': 'ListItem', position: 3, name: 'SEF bilingual reader', item: U(self) },
+  ],
+};
+const updated = '2026-12-17';
+---
+
+<Base
+  title="SEF bilingual book reader — offline snapshot of a 75-chapter textbook"
+  description="Open one self-contained HTML file and read all 75 bilingual chapters, six appendices and the quiz answers of the SEF software-engineering textbook (v0.66 candidate) offline. No account, no tracking; sha256 and byte count printed on the page; source of truth is the public sef-founders repo."
+  path={self}
+  lang="en"
+  switchHref="/zh/tools/sef-reader">
+  <section class="wrap measure flow">
+    <header class="flow stack-sm">
+      <h1>SEF bilingual book reader</h1>
+      <p class="meta">
+        Offline snapshot · one self-contained HTML file · {bytes} bytes · updated {updated} ·
+        mirror <a href="/m/pages/sef-reader.md">/m/pages/sef-reader.md</a>
+      </p>
+      <p>
+        The whole book in one file: 75 chapters in Chinese and English (written independently, aligned by ID),
+        six appendices, the quiz answers and the capstone forms. Switch languages, zoom figures, reveal answers.
+        It reads offline once loaded; source links inside chapters need internet.
+      </p>
+      <p>
+        <a href={reader} rel="noopener">Open the reader →</a>
+        <span class="meta"> (same tab; right-click or middle-click to keep this page open)</span>
+      </p>
+    </header>
+
+    <h2>Provenance, printed so you can check it</h2>
+    <p class="meta mono">
+      sha256 (this snapshot) {sha}<br />
+      bytes (this snapshot) {bytes}<br />
+      sha256 (upstream reader.html) {upstreamSha}<br />
+      bytes (upstream) {upstreamBytes} · what the repo's CURRENT_EDITION.json records<br />
+      snapshot of: https://github.com/OwenJiong24/sef-founders · reader.html · v0.66 QA4D3 build<br />
+      regenerate upstream: python build.py (see START_HERE.md in the repo)
+    </p>
+    <p>
+      The snapshot is the upstream file plus one <span class="meta mono">noindex</span> meta line (the artifact
+      stays out of search indexes; the entry page carries the SEO copy). If the repo's reader is rebuilt, this
+      snapshot is re-copied and both hashes on this page updated with it — the page never carries a hash the file
+      does not have.
+    </p>
+
+    <h2>What this tool is not</h2>
+    <p>
+      Not a finished edition. The book's 75-chapter independent review, rights clearance and final visual
+      acceptance are open gates in the repo; the reader shows publication-candidate text. It also collects
+      nothing: no account, no network calls, progress kept in your own browser storage.
+    </p>
+
+    <h2>Questions</h2>
+    {faq.map((f) => (
+      <div class="flow stack-sm">
+        <p class="post-title">{f.q}</p>
+        <p>{f.a}</p>
+      </div>
+    ))}
+
+    <p class="meta">
+      Related: the essay behind this snapshot, <a href="/essays/2026-12-17-sef-founders-open-source/">SEF open-source snapshot: 1,776 files, zero privacy-scan hits</a> ·
+      tools index <a href="/tools">/tools</a>
+    </p>
+  </section>
+  <script type="application/ld+json" set:html={JSON.stringify(appLd)}></script>
+  <script type="application/ld+json" set:html={JSON.stringify(faqLd)}></script>
+  <script type="application/ld+json" set:html={JSON.stringify(crumbLd)}></script>
+</Base>

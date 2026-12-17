@@ -45,7 +45,11 @@ const pages = files.filter((f) => f.endsWith('.html'));
 for (const f of pages) {
   const html = readFileSync(f, 'utf8');
   const self = norm(relative(DIST, f).split(sep).join('/').replace(/(^|\/)index\.html$/, '$1').replace(/\.html$/, ''));
-  for (const m of html.matchAll(/(?:href|src)="([^"]+)"/g)) {
+  // 代码块是教学标本：里面的 href/src/锚点是转义文本，不是可导航链接
+  //（2026-12-17：reader.html 里转义的 <img src="mug.webp"> 标本曾被计成相对死链）。
+  // 扫属性前先摘掉 <pre>/<code> 区域；锚点 id 存在性仍用全文。
+  const scan = html.replace(/<pre[\s\S]*?<\/pre>/gi, ' ').replace(/<code[\s\S]*?<\/code>/gi, ' ');
+  for (const m of scan.matchAll(/(?:href|src)="([^"]+)"/g)) {
     const raw = m[1];
     if (/^(https?:|mailto:|tel:|data:|\/\/)/.test(raw)) continue;
     if (raw.startsWith('#')) {

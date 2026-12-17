@@ -161,6 +161,14 @@ export const tools: Tool[] = [
     status: 'live',
   },
   {
+    nameEn: 'SEF bilingual book reader',
+    nameZh: 'SEF 双语全书阅读稿',
+    href: '/tools/sef-reader',
+    descEn: 'Offline snapshot of the 75-chapter bilingual software-engineering textbook (v0.66 candidate): one self-contained HTML file with chapters, appendices and quiz answers; sha256 printed on the page.',
+    descZh: 'SEF 教材（v0.66 候选）75 章双语全书的离线快照：一个自包含 HTML 文件，装下正文、附录与测验解析；页上印 sha256。',
+    status: 'live',
+  },
+  {
     nameEn: 'Listing photo checklist',
     nameZh: '主图拍摄清单',
     href: '',

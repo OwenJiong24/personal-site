@@ -124,6 +124,7 @@ export function mdMirrorFor(path: string): string | null {
   if (m) return entryMirrorPath(m[1], m[2], isZh ? 'zh' : 'en');
   const prod = /^\/products\/([\w.-]+)$/.exec(clean);
   if (prod) return `/m/products/${prod[1]}.md`;
+  if (clean === '/tools/sef-reader') return '/m/pages/sef-reader.md';
   const tool = /^\/tools\/([\w.-]+)$/.exec(clean);
   if (tool) return `/m/tools/${tool[1]}.md`;
   const page = clean === '/' ? 'home' : clean.slice(1);
@@ -183,7 +184,7 @@ export async function indexDoc(root: URL): Promise<string> {
     '',
     '## Pages',
     '',
-    `- [Home](${abs(root, '/m/pages/home.md')}) · [Frameworks](${abs(root, '/m/pages/frameworks.md')}) · [About](${abs(root, '/m/pages/about.md')}) · [Now](${abs(root, '/m/pages/now.md')}) · [Services](${abs(root, '/m/pages/services.md')}) · [Support](${abs(root, '/m/pages/support.md')}) · [Tools](${abs(root, '/m/pages/tools.md')}) · [Market search](${abs(root, '/m/pages/markets.md')}) · [Products](${abs(root, '/m/pages/products.md')}) · [Uses](${abs(root, '/m/pages/uses.md')}) · [Verify](${abs(root, '/m/pages/verify.md')}) · [Tags](${abs(root, '/m/pages/tags.md')}) · [Timeline](${abs(root, '/m/pages/timeline.md')})`,
+    `- [Home](${abs(root, '/m/pages/home.md')}) · [Frameworks](${abs(root, '/m/pages/frameworks.md')}) · [About](${abs(root, '/m/pages/about.md')}) · [Now](${abs(root, '/m/pages/now.md')}) · [Services](${abs(root, '/m/pages/services.md')}) · [Support](${abs(root, '/m/pages/support.md')}) · [Tools](${abs(root, '/m/pages/tools.md')}) · [Market search](${abs(root, '/m/pages/markets.md')}) · [Products](${abs(root, '/m/pages/products.md')}) · [Uses](${abs(root, '/m/pages/uses.md')}) · [Verify](${abs(root, '/m/pages/verify.md')}) · [Tags](${abs(root, '/m/pages/tags.md')}) · [Timeline](${abs(root, '/m/pages/timeline.md')}) · [SEF reader](${abs(root, '/m/pages/sef-reader.md')})`,
     `- First-party product mirrors: ${abs(root, '/m/products/' + 'soy-candle-kit' + '.md')}`,
     '',
     '## Entries (English, root URLs)',
@@ -227,8 +228,8 @@ export async function allDoc(root: URL): Promise<string> {
   return [...head, `Total: ${all.length} entries (${en.length} English, ${zh.length} Chinese). Full bodies included; chain head above.`, '', ...parts].join('\n');
 }
 
-export type PageName = 'home' | 'frameworks' | 'about' | 'now' | 'services' | 'support' | 'tools' | 'markets' | 'products' | 'uses' | 'verify' | 'tags' | 'timeline';
-export const PAGE_NAMES: PageName[] = ['home', 'frameworks', 'about', 'now', 'services', 'support', 'tools', 'markets', 'products', 'uses', 'verify', 'tags', 'timeline'];
+export type PageName = 'home' | 'frameworks' | 'about' | 'now' | 'services' | 'support' | 'tools' | 'markets' | 'products' | 'uses' | 'verify' | 'tags' | 'timeline' | 'sef-reader';
+export const PAGE_NAMES: PageName[] = ['home', 'frameworks', 'about', 'now', 'services', 'support', 'tools', 'markets', 'products', 'uses', 'verify', 'tags', 'timeline', 'sef-reader'];
 
 /** 工具页的 Markdown 镜像：/m/tools/<slug>.md。公式与算例照抄，机器不跑 JS 也能核对算术。 */
 export function toolDoc(t: (typeof toolList)[number], root: URL): string {
@@ -504,6 +505,19 @@ export async function pageDoc(name: PageName, root: URL): Promise<string> {
         '- No advertising, no sponsored posts (CEO decision, recorded in docs/STRATEGY.md).',
         '- Affiliate links only, always disclosed on the page that carries them.',
         '- No donation buttons yet: the support links in site config are intentionally empty, so nothing renders.',
+      ].join('\n') + '\n';
+
+    case 'sef-reader':
+      return [
+        ...head,
+        'Offline bilingual reader snapshot for the SEF textbook (v0.66 publication candidate): one self-contained HTML file with all 75 chapters, six appendices and the quiz answers.',
+        '中文：SEF 教材（v0.66 出版候选）的离线双语阅读稿快照：一个自包含 HTML 文件，75 章、六附录与测验解析。',
+        '',
+        `- EN page: ${abs(root, '/tools/sef-reader/')}`,
+        `- ZH page: ${abs(root, '/zh/tools/sef-reader/')}`,
+        `- Reader file: ${abs(root, '/sef-reader.html')} — snapshot sha256 1469463317b9733c928fc9f85e9b5c5829137b58fd4d6585a779101a83577ca0 (6,490,726 bytes, upstream plus one noindex meta line); upstream reader.html sha256 3f7d1d69691d6c89abcf4c6478c22a893fb7e85e4ace39b4c17f70e6c2788200 (6,490,688 bytes)`,
+        '- Source of truth: https://github.com/OwenJiong24/sef-founders (reader.html, built by build.py)',
+        '- Status: publication candidate; the 75-chapter independent review and rights clearance remain open gates.',
       ].join('\n') + '\n';
 
     case 'markets': {

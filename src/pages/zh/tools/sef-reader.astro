@@ -1,0 +1,133 @@
+---
+import Base from '../../../layouts/base.astro';
+import { site } from '../../../lib/site';
+
+// 数据型工具（不套计算器镜像管线）：SEF 双语全书阅读稿离线快照，2026-12-17 加。
+// 快照字节级等于 SEF 公开仓 reader.html（v0.66 QA4D3 构建）；哈希印在页上供核对。
+// 不用 iframe：站点基线 X-Frame-Options DENY + frame-ancestors 'none'，顶层链接打开阅读稿。
+
+const reader = '/sef-reader.html';
+const sha = '1469463317b9733c928fc9f85e9b5c5829137b58fd4d6585a779101a83577ca0';
+const bytes = '6,490,726';
+const upstreamSha = '3f7d1d69691d6c89abcf4c6478c22a893fb7e85e4ace39b4c17f70e6c2788200';
+const upstreamBytes = '6,490,688';
+const self = '/zh/tools/sef-reader';
+const root = Astro.site ?? new URL('https://orangeknows.com');
+const U = (x: string) => new URL(x, root).toString();
+
+const faq = [
+  {
+    q: '这个阅读稿是什么？',
+    a: '一个自包含的 HTML 文件，装着 SEF 教材（v0.66 出版候选）全部 75 章双语正文、六个附录、测验解析与毕业练习卷。打开它就能离线读；章内的来源链接需要联网。',
+  },
+  {
+    q: '文件从哪来？',
+    a: `公开仓 github.com/OwenJiong24/sef-founders 里 reader.html 的快照，由该仓 build.py 构建（v0.66 QA4D3 版）：上游字节加一行 noindex meta，是唯一差别。快照哈希（${sha}、${bytes} 字节）与上游哈希（${upstreamSha}、${upstreamBytes} 字节，即仓内 CURRENT_EDITION.json 记录的那个）都印在页下。`,
+  },
+  {
+    q: '它会收集什么吗？',
+    a: '不会。文件完全在你浏览器里跑：不注册、无网络调用；唯一的存储是阅读稿自己的本地阅读进度与语言模式记忆（localStorage）。托管响应头跟随站点基线。',
+  },
+  {
+    q: '书写完了吗？',
+    a: '没有。它是出版候选：75 章独立审查、权利清权与最终视觉验收在仓里仍是开放门禁（qa/EXT01_GATE_MATRIX.md）。阅读稿展示的是候选稿，不是定稿。',
+  },
+  {
+    q: '手机能读吗？',
+    a: '能。阅读稿有三种语言模式（中 / 英 / 双语）与可放大图形；QA 记录里有离线双视口检查。移动端视觉验收在仓里仍是开放门禁。',
+  },
+  {
+    q: '阅读稿文件适用什么许可证？',
+    a: '内容许可 CC-BY-4.0（正文、图、解析）；重新生成它的构建脚本走 MIT。归属表在仓内 LICENSE。',
+  },
+];
+
+const appLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebApplication',
+  name: 'SEF 双语全书阅读稿（离线快照）',
+  url: U(self),
+  applicationCategory: 'EducationalApplication',
+  operatingSystem: 'Any (browser)',
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  browserRequirements: 'Static self-contained HTML; works offline once loaded. The reader keeps its own reading progress in local browser storage.',
+  inLanguage: 'zh-Hans',
+  creator: { '@type': 'Person', name: site.author, url: U('/') },
+};
+const faqLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+};
+const crumbLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: U('/') },
+    { '@type': 'ListItem', position: 2, name: 'Tools', item: U('/zh/tools') },
+    { '@type': 'ListItem', position: 3, name: 'SEF 双语阅读稿', item: U(self) },
+  ],
+};
+const updated = '2026-12-17';
+---
+
+<Base
+  title="SEF 双语全书阅读稿：75 章教材的离线快照"
+  description="打开一个自包含 HTML 文件，离线读 SEF 软件工程教材（v0.66 候选）全部 75 章双语正文、六附录与测验解析。不注册、无追踪；页上印 sha256 与字节数；真源是公开仓 sef-founders。"
+  path={self}
+  lang="zh"
+  switchHref="/tools/sef-reader">
+  <section class="wrap measure flow">
+    <header class="flow stack-sm">
+      <h1>SEF 双语全书阅读稿</h1>
+      <p class="meta">
+        离线快照 · 一个自包含 HTML 文件 · {bytes} 字节 · 更新 {updated} ·
+        镜像 <a href="/m/pages/sef-reader.md">/m/pages/sef-reader.md</a>
+      </p>
+      <p>
+        整本书装在一个文件里：75 章中英各自独立成文（ID 对齐）、六个附录、测验解析与毕业练习卷。
+        切换语言、放大图形、展开解析。加载后离线可读；章内来源链接需要联网。
+      </p>
+      <p>
+        <a href={reader} rel="noopener">打开阅读稿 →</a>
+        <span class="meta">（同标签页打开；右键或中键可保留本页）</span>
+      </p>
+    </header>
+
+    <h2>出处，印在页上供核对</h2>
+    <p class="meta mono">
+      sha256（本快照）{sha}<br />
+      bytes（本快照）{bytes}<br />
+      sha256（上游 reader.html）{upstreamSha}<br />
+      bytes（上游）{upstreamBytes} · 即仓内 CURRENT_EDITION.json 记录的那个<br />
+      快照自：https://github.com/OwenJiong24/sef-founders · reader.html · v0.66 QA4D3 构建<br />
+      上游重新生成：python build.py（见仓内 START_HERE.md）
+    </p>
+    <p>
+      快照 = 上游文件加一行 <span class="meta mono">noindex</span> meta（制品不进搜索索引，入口页承担 SEO 文案）。
+      仓里 reader 重建后，这里随抄同步更新，页上两个哈希一起换——页面永远不携带文件上没有的哈希。
+    </p>
+
+    <h2>这个工具不是什么</h2>
+    <p>
+      不是定稿。书稿的 75 章独立审查、权利清权与最终视觉验收在仓里仍是开放门禁；阅读稿展示的是
+      出版候选文本。它也不收集任何东西：不注册、无网络调用，进度存在你自己的浏览器存储里。
+    </p>
+
+    <h2>问题</h2>
+    {faq.map((f) => (
+      <div class="flow stack-sm">
+        <p class="post-title">{f.q}</p>
+        <p>{f.a}</p>
+      </div>
+    ))}
+
+    <p class="meta">
+      相关：快照背后的文章 <a href="/zh/essays/2026-12-17-sef-founders-open-source/">SEF 开源快照：1,776 个文件、隐私扫描 0 命中</a> ·
+      工具索引 <a href="/zh/tools">/zh/tools</a>
+    </p>
+  </section>
+  <script type="application/ld+json" set:html={JSON.stringify(appLd)}></script>
+  <script type="application/ld+json" set:html={JSON.stringify(faqLd)}></script>
+  <script type="application/ld+json" set:html={JSON.stringify(crumbLd)}></script>
+</Base>
