@@ -82,6 +82,8 @@ On a 5090 32 GB + 96 GB RAM: Qwen4-35B-A3B NVFP4 at 512K int8 as the daily (290�
 
 **P1 (check date 2026-12-22):** after two more weeks of daily agent traffic, the Qwen4 stack's cumulative counters (totals.json + the metrics endpoint, same fields as this page) will show prefix-cache hit ≥ 90% and output-weighted decode ≥ 300 tok/s; the result gets appended here whatever it says, because the record chain makes deleting it visible. **P2 (check date 2026-12-22):** 20 image requests at 512K / 0.64 GiB reserve versus 20 at 448K / 1.0 GiB — both failure counts published; the position being staked: 512K fails more often, because the dynamic encoder finds fewer free expert slots.
 
+*Addendum (2026-12-22 check): **P1 not measured.** `totals.json` still shows the 2026-12-08 snapshot (last written 22:55:31Z that day): 2,356 requests, cache hit 93.8%, output-weighted decode ≈ 378 tok/s — those are the numbers this page already published, not two more weeks of daily agent traffic. No new counters were recorded, so the ≥ 90% / ≥ 300 tok/s clauses are neither confirmed nor refuted. **P1 stays open; re-check once the stack has run two weeks of daily traffic.** **P2 not run** (40 image requests against the live stack); open as well.*
+
 *Addendum (2026-12-08): the three separate repositories were merged into this single comparison repo; the two deep-dives now live under `stacks/` in the same repo.*
 
 *Related: [the open-sourcing of this machine's dictation tool](/essays/2026-11-18-vox-open-source/) and the [gear list](/uses/). Repo: [field guide & side-by-side comparison](https://github.com/OwenJiong24/local-llm-5090-field-guide) (stacks: Qwen4 / Flash-Next / Strata / nInfer-27B).*
