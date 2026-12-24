@@ -90,5 +90,6 @@ faq:
 - **P1**：到 **2026-12-24**，重读三篇（以及 handbook 那篇，如果 403 解除），公布任何措辞变化——数量上限、字符规则、或「两者都填」的指令——带新读取日期。没变就照写「没变」。
 - **P2**：到 **2027-01-10**，公布一款 listing 的四周对比：两套 13 标签（分配表 vs 现有习惯集），Shop Manager 统计的每访客浏览量，带日期。浏览量不动，本页照写「多样数组的建议对我们未证实」。
 - **现在未验证**：分配表的效果；每个 folklore 习惯的效果；handbook 那篇会补充什么（普通抓取器读不到）。**只有引用的官方原文、它的 URL 与读取日期被断言。**
+- **P1 核对（2026-12-24）：无措辞变化。** 三篇 2026-12-24 重读（tags 48,312 字节、attributes 60,605 字节、SKU 43,922 字节——各比 2026-12-10 少 105 字节，共享模板改动、非内容）：「up to 13 tags per listing」「up to 20 characters」「use a diverse array of tags」「Fill out both attributes and tags」全部按引用保留。handbook 那篇对普通抓取器仍 404。P2（2027-01-10）不变。
 
 相关：[能转化的 listing](/zh/guides/2026-11-01-listing-that-converts/)、[挣评价](/zh/guides/2026-11-02-earning-reviews/)、[礼物组合装定价](/zh/guides/2026-12-08-gift-bundle-pricing-math/)、[渠道对比表](/zh/essays/2026-11-03-handmade-selling-channels-2027/)、[定价计算器](/zh/tools/pricing-calculator/)。
